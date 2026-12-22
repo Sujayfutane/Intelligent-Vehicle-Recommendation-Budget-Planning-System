@@ -1,0 +1,7 @@
+vehicle_id,brand,model,vehicle_type,body_type,price,fuel_type,transmission,mileage,engine_capacity,seating_capacity,safety_rating,maintenance_cost,popularity_score,launch_year
+BIKE001,Hero,Splendor Plus,Bike,Commuter,80000,Petrol,Manual,70,97,2,3,3500,95,2025
+BIKE002,Royal Enfield,Classic 350,Bike,Cruiser,200000,Petrol,Manual,35,349,2,4,8000,93,2025
+BIKE003,Bajaj,Pulsar N160,Bike,Sports,130000,Petrol,Manual,45,164,2,4,5000,87,2025
+BIKE004,TVS,Apache RTR 160,Bike,Sports,125000,Petrol,Manual,45,159,2,4,4800,88,2025
+BIKE005,Ather,450X,Bike,Electric Scooter,150000,Electric,Automatic,120,0,2,4,3000,86,2025
+BIKE006,Honda,Activa 6G,Bike,Scooter,85000,Petrol,Automatic,50,110,2,3,4000,94,2025

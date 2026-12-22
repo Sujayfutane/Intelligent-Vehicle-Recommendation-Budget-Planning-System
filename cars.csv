@@ -1,0 +1,11 @@
+vehicle_id,brand,model,vehicle_type,body_type,price,fuel_type,transmission,mileage,engine_capacity,seating_capacity,safety_rating,maintenance_cost,popularity_score,launch_year
+CAR001,Maruti Suzuki,Swift,Car,Hatchback,650000,Petrol,Manual,24.8,1197,5,3,9000,90,2025
+CAR002,Hyundai,i20,Car,Hatchback,800000,Petrol,Manual,20.4,1197,5,3,11000,85,2025
+CAR003,Tata,Nexon,Car,SUV,850000,Petrol,Manual,17.4,1199,5,5,12000,94,2025
+CAR004,Hyundai,Creta,Car,SUV,1200000,Petrol,Manual,17.4,1497,5,4,15000,96,2025
+CAR005,Maruti Suzuki,Baleno,Car,Hatchback,750000,Petrol,Automatic,22.9,1197,5,3,8500,88,2025
+CAR006,Mahindra,Scorpio N,Car,SUV,1500000,Diesel,Manual,15.4,2184,7,5,18000,91,2025
+CAR007,Tata,Punch,Car,SUV,600000,Petrol,Manual,20.1,1199,5,5,10000,89,2025
+CAR008,Kia,Seltos,Car,SUV,1100000,Petrol,Automatic,17.7,1497,5,4,14000,92,2025
+CAR009,Toyota,Innova Hycross,Car,MPV,1900000,Hybrid,Automatic,23.2,1987,7,5,16000,93,2025
+CAR010,Tata,Tiago EV,Car,Hatchback,800000,Electric,Automatic,250.0,0,5,4,7000,84,2025
